@@ -45,6 +45,7 @@ button { font: inherit; }
   color: #55361f;
   background: transparent;
   cursor: pointer;
+  white-space: nowrap;
 }
 
 .theme-button.is-active {
@@ -74,7 +75,7 @@ button { font: inherit; }
 }
 
 .eyebrow { margin: 0 0 7px; color: #c78e78; letter-spacing: .08em; }
-h1, h2, p { margin-top: 0; }
+h1, h2, p { margin-top: 0; text-wrap: pretty; }
 h1 { margin-bottom: 0; color: #55361f; font-size: clamp(2rem, 6vw, 3.6rem); font-weight: 500; }
 h2 { color: #55361f; font-weight: 500; }
 
@@ -191,6 +192,7 @@ h2 { color: #55361f; font-weight: 500; }
   z-index: 7;
   transform: translateX(-50%);
   min-width: 132px;
+  white-space: nowrap;
   padding: 11px 17px;
   border: 1px solid #f7dcd1;
   border-radius: 6px;
@@ -468,8 +470,8 @@ h2 { color: #55361f; font-weight: 500; }
 
 @media (max-width: 620px) {
   .draw-app { padding: 24px 14px 40px; }
-  .theme-switcher { display: flex; width: 100%; }
-  .theme-button { flex: 1; min-width: 0; }
+  .theme-switcher { display: flex; flex-wrap: wrap; width: 100%; }
+  .theme-button { flex: 1 1 auto; min-width: auto; padding-inline: 8px; }
   .content-actions { grid-template-columns: 1fr; }
   .topbar { align-items: start; }
   .stage { min-height: 610px; margin-top: 20px; padding-inline: 8px; }
